@@ -1,0 +1,14 @@
+{
+  "name": "cto",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "packages/mcp-server",
+    "packages/chrome-extension"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:server": "npm run build -w packages/mcp-server",
+    "build:extension": "npm run build -w packages/chrome-extension"
+  }
+}
